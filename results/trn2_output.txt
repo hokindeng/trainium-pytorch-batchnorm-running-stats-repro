@@ -1,0 +1,7 @@
+$ python run.py
+torch 2.14.0+cpu, torch-neuronx 2.14.3.1.5+b3b0a82, neuronx-cc 2.29.40821.0+49bd17bc, Python 3.12.3
+cpu     running_mean [0.4401097297668457, 0.5088955760002136, 0.5626612901687622, 0.5512627363204956]
+cpu     running_var  [1.735352635383606, 2.3786399364471436, 1.6187447309494019, 1.782821774482727]
+neuron  running_mean [0.0, 0.0, 0.0, 0.0]
+neuron  running_var  [1.0, 1.0, 1.0, 1.0]
+RESULT: BUG REPRODUCED (statistics still at their initial values)
